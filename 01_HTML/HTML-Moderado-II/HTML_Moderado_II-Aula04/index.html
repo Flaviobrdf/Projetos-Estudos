@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <title>HTML Moderado II</title>
+    <style type="text/css">
+        iframe{
+            width: 500px;
+            height: 500px;
+            border: none;
+        }
+        a{
+            display: block;
+        }
+        #banner{
+            width: 500px;
+            height: 100px;
+            border: solid;
+        }
+    </style>
+    <script>
+        function trocaBanner(){
+            var num=Math.floor(Math.random()*3);
+            var imgs=['b1.png','b2.png','b3.png']
+            document.getElementById("banner").src=imgs[num];
+        }
+        function iniciar(){
+            trocaBanner();
+            setInterval(trocaBanner, 3000);
+        }
+        window.addEventListener("load", iniciar);
+    </script>
+</head>
+
+<body>
+    <h1>04 - tag iframe - parte 2</h1>
+    
+    <iframe src="" name="banner" id="banner"></iframe>
+    <br>
+    <a href="./indexHTML-bII-16.html" target="main">HTML Básico Parte I - Aula 16</a>
+    <a href="https://www.gpnet.com.br/" target="main">Site G&P</a>
+    <a href="https://www.google.com.br" target="main">Site Google</a>
+    <iframe src="https://www.gpnet.com.br/" name="main"></iframe>
+
+</body>
+
+</html>

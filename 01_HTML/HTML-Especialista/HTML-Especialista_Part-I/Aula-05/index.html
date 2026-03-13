@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Especialista Part I</title>
+    <link type="text/css" rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Aula 05 - Galeria de Imagem</h1>
+
+    <section class="galeria">
+        <img src="img/01.jpg" alt="" onclick="mostrarImagem(this)">
+        <img src="img/02.jpg" alt="" onclick="mostrarImagem(this)">
+        <img src="img/03.jpg" alt="" onclick="mostrarImagem(this)">
+        <img src="img/04.jpg" alt="" onclick="mostrarImagem(this)">
+        <img src="img/05.jpg" alt="" onclick="mostrarImagem(this)">
+        <img src="img/06.jpg" alt="" onclick="mostrarImagem(this)">
+    </section>
+
+    <section class="conteiner">
+        <span onclick="this.parentElement.style.display='none'" class="btnFechar">&times;</span>
+        <img id="imagemGrande" src="" alt="">
+    </section>
+
+    <section>
+        <p>Galeria de imagens</p>
+    </section>
+
+    <script type="text/javascript" src="script.js"></script>
+    
+</body>
+
+</html>

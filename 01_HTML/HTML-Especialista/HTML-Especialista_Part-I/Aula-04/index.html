@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Especialista Part I</title>
+    <link type="text/css" rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Aula 04 - Slideshow p2</h1>
+
+    <section class="slideshow-conteiner">
+
+        <div class="slide fade">
+            <div class="numeroSlide">1/4</div>
+            <img src="img/s1.jpg" style="width: 100%;" class="imgSlide" alt="Slide 1">
+            <div class="textoSlide">Slide 1</div>
+        </div>
+
+        <div class="slide fade">
+            <div class="numeroSlide">2/4</div>
+            <img src="img/s2.jpg" style="width: 100%;" class="imgSlide" alt="Slide 2">
+            <div class="textoSlide">Slide 2</div>
+        </div>
+
+        <div class="slide fade">
+            <div class="numeroSlide">3/4</div>
+            <img src="img/s3.jpg" style="width: 100%;" class="imgSlide" alt="Slide 3">
+            <div class="textoSlide">Slide 3</div>
+        </div>
+
+        <div class="slide fade">
+            <div class="numeroSlide">4/4</div>
+            <img src="img/s3.png" style="width: 100%;" class="imgSlide" alt="Slide 4">
+            <div class="textoSlide">Slide 4</div>
+        </div>
+
+        <a class="btnAnterior" href="#" onclick="mudarSlide(-1)">&lsaquo;</a>
+        <a class="btnProximo" href="#" onclick="mudarSlide(1)">&rsaquo;</a>
+
+    </section>
+
+    <section style="text-align: center;">
+        <span class="indicador" onclick="slideAtual(1)"></span>
+        <span class="indicador" onclick="slideAtual(2)"></span>
+        <span class="indicador" onclick="slideAtual(3)"></span>
+        <span class="indicador" onclick="slideAtual(4)"></span>
+    </section>
+
+    <script type="text/javascript" src="script.js"></script>
+
+</body>
+
+</html>

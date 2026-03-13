@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Moderado I</title>
+    <style>
+        .quebra {
+            display: block;
+
+        }
+
+        .espaco {
+            margin-bottom: 15px;
+        }
+
+        .espaco_t {
+            margin-top: 15px;
+        }
+
+        form {
+            border: 1px solid #000;
+            padding: 10px;
+            border-radius: 15px;
+            background-color: #eee;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>01 - Formulário P5 (month, week, hidden)</h1>
+
+    <form name="f_cadastro" action="#" method="get">
+
+        <label class="quebra">Mes:</label>
+        <input type="month" name="f_mes">
+
+        <label class="quebra espaco_t">Semana:</label>
+        <input type="week" name="f_semana">
+
+        <input type="hidden" name="canal" value="cfbcursos">
+        <input type="hidden" name="curso" value="html5">
+
+        <!-- <input type="espaco_t quebra" type="submit" name="f_enviar" value="Enviar"> -->
+
+        <input class="espaco_t quebra" type="submit" name="f_enviar" value="Enviar">
+
+    </form>
+
+</body>
+
+</html>

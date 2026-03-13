@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Moderado I</title>
+    <style>
+        .quebra {
+            display: block;
+
+        }
+
+        .espaco {
+            margin-bottom: 15px;
+        }
+
+        .espaco_t {
+            margin-top: 15px;
+        }
+
+        form {
+            border: 1px solid #000;
+            padding: 10px;
+            border-radius: 15px;
+            background-color: #eee;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>05 - Formulário P9 (select, option)</h1>
+
+    <form name="f_cadastro" action="#" method="get" enctype="multipart/form-data">
+
+        <select name="f_cor" size="2">
+            <option>Preto</option>
+            <option>Branco</option>
+            <option>Vermelho</option>
+            <option>Verde</option>
+            <option>Azul</option>
+        </select>
+
+        <select name="f_gen">
+            <option value="M">Masulino</option>
+            <option value="F">Feminino</option>
+
+            <input class="espaco_t quebra" type="submit" name="f_enviar" value="Enviar">
+        </select>
+
+        <select name="f_cod">
+            <option value="ip3d7">Impressora 3D YUT65</option>
+            <option value="t98">TV 98" LED</option>
+
+            <input class="espaco_t quebra" type="submit" name="f_enviar" value="Enviar">
+        </select>
+
+    </form>
+
+</body>
+
+</html>

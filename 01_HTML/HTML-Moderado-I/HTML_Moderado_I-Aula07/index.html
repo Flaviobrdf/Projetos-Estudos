@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Moderado I</title>
+    <style>
+        .quebra {
+            display: block;
+
+        }
+
+        .espaco {
+            margin-bottom: 15px;
+        }
+
+        .espaco_t {
+            margin-top: 15px;
+        }
+
+        form {
+            border: 1px solid #000;
+            padding: 10px;
+            border-radius: 15px;
+            background-color: #eee;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>07 - Formulário P11 (fieldset)</h1>
+
+    <form name="f_cadastro" action="#" method="get" enctype="multipart/form-data">
+
+        <fieldset disabled>
+            <legend>Dados 1:</legend>
+            <label for="f_nome">Nome:</label>
+            <input type="text" name="f_nome" id="f_nome" class="quebra">
+            <br>
+
+            <label for="f_telefone">Telefone:</label><br>
+            <input type="tel" name="f_telefone" id="f_telefone" class="quebra">
+            <br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Dados 2:</legend>
+            <label for="f_nome">Possui Carro:</label><br>
+            <input type="radio" name="f_carro" id="f_carro" value="s" checked>SIM <br>
+            <input type="radio" name="f_carro" id="f_carro" value="n" checked>NÃO <br>
+
+            <br>
+            <label for="f_nome">Possui casa própria:</label><br>
+            <input type="radio" name="f_casa" id="f_carro" value="s" checked>SIM <br>
+            <input type="radio" name="f_casa" id="f_carro" value="n" checked>NÃO <br>
+
+            <input class="espaco_t quebra" type="submit" name="f_enviar" value="Enviar">
+        </fieldset>
+
+
+
+    </form>
+
+</body>
+
+</html>

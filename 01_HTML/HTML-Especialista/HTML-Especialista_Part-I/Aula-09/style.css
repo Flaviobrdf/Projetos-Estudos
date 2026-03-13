@@ -1,0 +1,16 @@
+body {
+    height: 100%;
+    margin: 0;
+}
+
+p {
+    font-size: 50px;
+}
+
+.bg {
+    background-image: url("img/01.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}

@@ -1,0 +1,61 @@
+html {
+    box-sizing: border-box;
+
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+.colunaCartao {
+    float: left;
+    width: 25%;
+    margin-bottom: 15px;
+    padding: 0 8px;
+}
+
+.cartao {
+    box-shadow: 0 4px 8px 0 rgb(0, 0, 0, 0.2);
+}
+
+.textoCartao {
+    padding: 0 16px;
+    padding-bottom: 5px;
+}
+
+.textoCartao::after, .linhaCartao::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.titulo {
+    color: #444;
+}
+
+.botao {
+    border: none;
+    outline: 0;
+    display: inline-block;
+    padding: 8px;
+    color: #fff;
+    background-color: #000;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+}
+
+.botao:hover {
+    background-color: #444;
+}
+
+@media screen and (max-widht: 800px) {
+    .colunaCartao{
+        width: 100%;
+        display: block;
+    }
+}
+
+.imagem {
+    width: 100%;
+}

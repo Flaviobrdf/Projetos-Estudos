@@ -1,0 +1,14 @@
+dl {
+    border: 3px solid #888;
+    padding:  10px;
+    border-radius: 5px;
+    background-color: #eee;
+}
+
+dt {
+    color: #44c;
+}
+
+dd {
+    color: #c66;
+}

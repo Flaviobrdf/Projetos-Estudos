@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Especialista Part I</title>
+    <link type="text/css" rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Aula 13 - Galeria de imagens filtrável</h1>
+
+    <section class="galeria">
+        <header id="cabecalhoGaleria">
+            <button class="btn ativo" onclick="gerenciarImagens('tudo')">Tudo</button>
+            <button class="btn" onclick="gerenciarImagens('c1')">Cursos 1</button>
+            <button class="btn" onclick="gerenciarImagens('c2')">Cursos 2</button>
+            <button class="btn" onclick="gerenciarImagens('c3')">Cursos 3</button>
+        </header>
+
+        <article class="imagens">
+            <img src="img/01.jpg" class="img c1" style="width: 100%;">
+            <img src="img/02.jpg" class="img c1" style="width: 100%;">
+            <img src="img/03.jpg" class="img c2" style="width: 100%;">
+            <img src="img/04.jpg" class="img c2" style="width: 100%;">
+            <img src="img/05.jpg" class="img c3" style="width: 100%;">
+            <img src="img/06.jpg" class="img c3" style="width: 100%;">
+        </article>
+    </section>
+    <script type="text/javascript" src="script.js"></script>
+</body>
+
+</html>

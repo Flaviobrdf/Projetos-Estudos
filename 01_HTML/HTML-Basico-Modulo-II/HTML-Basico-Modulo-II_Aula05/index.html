@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML-Basico-Modulo-II</title>
+
+    <style>
+
+    </style>
+
+    <script>
+        function abrirDialog() {
+            document.getElementById("d1").setAttribute("open","");
+        }
+        function fecharDialog() {
+            document.getElementById("d1").removeAttribute("open");
+        }
+    </script>
+
+</head>
+
+<body>
+    <h1>Aula 05 - Tag dialog</h1>
+
+    <button onclick="abrirDialog()">Abrir</button>
+    <button onclick="fecharDialog()">Fechar</button>
+    <dialog id="d1" open>
+
+    <p><dfn title="Linguagem de Marcação">HTML</dfn> é uma linguagem de marcação de texto</p>
+
+    <p><dfn><abbr title="Página WEB">CSS</abbr></dfn> é um documento de estilo para formatação de texto.</p>
+
+</dialog>
+
+
+    <script src="./js/script.js"> </script>
+</body>
+
+</html>

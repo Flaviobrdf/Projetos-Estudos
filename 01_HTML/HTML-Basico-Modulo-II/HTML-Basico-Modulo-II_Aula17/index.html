@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML-Basico-Modulo-II</title>
+    <style>
+        .quebra{display: block;
+
+        }
+        .espaco{
+            margin-bottom: 15px;
+        }
+        .espaco_t{
+            margin-top: 15px;
+        }
+        form{
+            border: 1px solid #000;
+            padding: 10px;
+            border-radius: 15px;
+            background-color: #eee;
+        }
+    </style>
+</head>
+<body>
+    <h1>Aula 17 - Formulário P4 (date, time, datetime-local)</h1>
+
+    <form name="f_cadastro" action="#" method="get">
+        <label class="quebra espaco_t">Hora: </label>
+        <input type="time" name ="f_hora" min="09:00" max="17:00" required>
+
+        <label class="quebra espaco_t">Data: </label>
+        <input type="date" name ="f_data" min="2024-03-15" max="2024-03-30" required>
+
+        <label class="quebra espaco_t">Data e hora: </label>
+        <input type="datetime-local" name ="f_data_hora"  required>
+      
+        <input class="espaco_t quebra" type="submit" name="f_entrar" value="Entrar">
+    
+    </form>
+    
+</body>
+</html>

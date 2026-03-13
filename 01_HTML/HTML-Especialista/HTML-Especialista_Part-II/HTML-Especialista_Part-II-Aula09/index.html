@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Especialista Part II</title>
+    <link type="text/css" rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Aula 9 - Canvas: Movimentar elementos 3</h1>
+    
+    <canvas id="desenho1" width="500" height="500">
+        <h3>Seu Browser não possui suporte ao Canvas</h3>
+    </canvas>
+      
+    <script type="text/javascript">
+        let canvas = document.getElementById('desenho1')
+        let ctx = canvas.getContext('2d')
+        let dx = 1
+        let dy = 0
+        let px = 0
+        let py = 0
+        let l_ret = a_ret = 50
+        let l_canvas = a_canvas = 500
+
+        function desenha() {
+            ctx.clearRect(0, 0, l_canvas, a_canvas)
+            
+            ctx.fillStyle = '#f00'
+            ctx.fillRect(px, py, l_ret, a_ret)
+            
+            ctx.lineWidth = 3
+            ctx.stokeStyle = '#000'
+            ctx.strokeRect(px, py, l_ret, a_ret)
+            
+            px += dx
+            py += dy
+            
+            if ((px<=0)&&(py<=0)){
+                dx=1
+                dy=0
+            }
+            if ((px+l_ret>=l_canvas)&&(py<=0)){
+                dx=0
+                dy=1
+            }
+            if ((px+l_ret>=l_canvas)&&(py+a_ret>=a_canvas)){
+                dx=-1
+                dy=0
+            }
+            if ((px<=0)&&(py+a_ret>=a_canvas)){
+                dx=0
+                dy=-1
+            }
+            
+            anima = requestAnimationFrame(desenha)
+        }
+        desenha()
+    </script>
+
+
+
+</body>
+</html>

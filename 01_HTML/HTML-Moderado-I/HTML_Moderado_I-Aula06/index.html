@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Moderado I</title>
+    <style>
+        .quebra {
+            display: block;
+
+        }
+
+        .espaco {
+            margin-bottom: 15px;
+        }
+
+        .espaco_t {
+            margin-top: 15px;
+        }
+
+        form {
+            border: 1px solid #000;
+            padding: 10px;
+            border-radius: 15px;
+            background-color: #eee;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>06 - Formulário P10 (list, datalist)</h1>
+
+    <form name="f_cadastro" action="#" method="get" enctype="multipart/form-data">
+
+        <input list="f_transportes" name="f_cor">
+        <datalist id="f_cores">
+            <option value="red">Vermelho</option>
+            <option value="green">Verde</option>
+            <option value="blue">Azul</option>
+            <option value="yellow">Amarelo</option>
+            <option value="white">Branco</option>
+            <option value="beige">Bege</option>
+        </datalist>
+        <datalist id="f_transportes">
+            <option value="01">Carro</option>
+            <option value="02">Avião</option>
+            <option value="03">Navio</option>
+            <option value="05">Motocicleta</option>
+        </datalist>
+        
+        <input class="espaco_t quebra" type="submit" name="f_enviar" value="Enviar">
+
+    
+
+    </form>
+
+</body>
+
+</html>

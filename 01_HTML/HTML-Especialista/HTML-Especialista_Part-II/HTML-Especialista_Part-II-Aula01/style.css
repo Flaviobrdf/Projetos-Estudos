@@ -1,0 +1,18 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.sec {
+    height: 600px;
+    color: #fff;
+}
+
+#sec1 {
+    background-color: #f00;
+}
+
+#sec2 {
+    height: 600px;
+    background-color: #0f0;
+    color: #fff;
+}

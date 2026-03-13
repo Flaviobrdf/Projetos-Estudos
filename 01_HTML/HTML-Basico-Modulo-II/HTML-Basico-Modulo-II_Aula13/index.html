@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML-Basico-Modulo-II</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        .rodape_final{
+            background-color: #000;
+            color: #fff;
+            display: flex; /*Um ao lado do outro*/
+            justify-content: space-around;
+        }
+        .art_rod{
+            border: 1px solid #000;
+            width: 33.33%;
+            margin: 10px;
+        }
+        .img_rodape{
+            width: inherit;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="header">
+        <h1>Aula 13 - Tag footer (rodapé)</h1>
+    </div>
+
+    <article>
+        <p>Corpo da página</p>
+    </article>
+
+    <footer class="rodape_final">
+        <article class="art_rod">
+            <img src="./img/gep.jpg" class="img_rodape">
+        </article>
+        <article class="art_rod">
+            <p>Curso Desenvolvimento WEB G&P</p>
+        </article>
+    </footer>
+</body>
+</html>
