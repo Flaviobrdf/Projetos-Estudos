@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Museu Nacional</title>
+</head>
+
+<body>
+    <header>
+        <div class="titulo">
+            <h2 class="titulo1">MUSEU</h2>
+            <h2 class="titulo2">NACIONAL</h2>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="">HOME</a></li>
+                <li><a href="">EXPOSIÇÕES</a></li>
+                <li><a href="">PESQUISA</a></li>
+                <li><a href="">ACERVO</a></li>
+                <li><a href="">VÍDEOS</a></li>
+                <li><a href="">FOTOS</a></li>
+                <li><a href="">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="main">
+        <div class="secao">
+            <img class="imgMuseu" src="./img/museu.png" alt="">
+
+            <div class="video-map">
+
+                <div class="secaoVideo">
+                    <h4>VIDEO: CONHEÇA O MUSEU</h4>
+                    <div class="videoYT">
+                        <iframe width="350" height="200" src="https://youtube.com/embed/17T64vqYS8w"
+                            allowfullscreen></iframe>
+                    </div>
+                    <h4>EXPOSIÇÕES</h4>
+                    <nav class="exposicoes">
+                        <ul>
+                            <li>• Os assustadores insetos</li>
+                            <li>• O crânio de Luzia, a mulher mais antiga do Brasil</li>
+                            <li>• Preguiça gigante e tigre-dentes-de-sabre</li>
+                            <li>• Plantas do Brasil Central</li>
+                            <li>• Teresa Cristina. A Imperatriz</li>
+                            <li>• Arte Com Dinosssauros - Paleoarte</li>
+                            <li><a href="">• Veja todos (65)</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="secaoMap">
+                    <h4>MAPA: ENCONTRE O MUSEU</h4>
+                    <div class="mapGoogle">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7350.432979520754!2d-43.22760178354808!3d-22.905384452037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997e58a085b7af%3A0x4d11e9a933d38ce3!2sMuseu%20Nacional%20-%20UFRJ!5e0!3m2!1spt-BR!2sbr!4v1716986554863!5m2!1spt-BR!2sbr"
+                            width="350" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <h4>200 ANOS DE HISTÓRIA</h4>
+                    <P> Numa ponta que avança sobre o mar, posteriormente conhecida como Ponta do Calabouço, entre as
+                        praias de Piaçaba e Santa Luzia, no centro histórico do Rio de Janeiro, os portugueses
+                        contruíram em 1603 a Fortaleza de Santiago, origem do conjunto arquitetônico que hoje abriga o
+                        Museu Histórico Nacional</P>
+
+                    <a href="#">Leia mais</a>
+                </div>
+            </div>
+
+        </div>
+        <div class="lateral">
+            <img class="imgdepoimento" src="./img/depoimento.png" alt="">
+            <div class="agVisita">
+                <h4>FAÇA UMA VISITA</h4>
+                <div class="visita">
+                    <p>Data</p>
+                    <input type="date" id="data">
+                    <p>Qtd pessoas</p>
+                    <input type="text" onkeypress="return event.charCode >=48 && event.charCode <=57" size="2" id="qtding">
+                </div>
+                <button onclick="ingressos ()">VERIFICAR DISPONIBILIDADE</button>
+            </div>
+
+
+            <div class="galeCentral">
+                <div class="dividirGal">
+                    <h4>GALERIA DE FOTOS</h4>
+                    <div class="galFotos">
+                        <div class="fundoImg">
+                            <img src="./img/imagem1.jpg" alt="">
+                        </div>
+                        <div class="fundoImg">
+                            <img src="./img/imagem2.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="dividirGal">
+                    <div class="galFotos">
+                        <div class="fundoImg">
+                            <img src="./img/imagem3.jpg" alt="">
+                        </div>
+                        <div class="fundoImg">
+                            <img src="./img/imagem4.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <img src="./img/fundo-rodape.png" alt="">
+
+        <nav>
+            <ul>
+                <li><a href="">home</a></li>
+                <li><a href="">exposições</a></li>
+                <li><a href="">pesquisa</a></li>
+                <li><a href="">acervo</a></li>
+                <li><a href="">vídeos</a></li>
+                <li><a href="">fotos</a></li>
+                <li><a href="">contato</a></li>
+            </ul>
+        </nav>
+
+        <div>
+            <p>2019 <a href="#">Museu Nacional</a> - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+<script src="javascript.js"></script>
+
+</body>
+
+</html>

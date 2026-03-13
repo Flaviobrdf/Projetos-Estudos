@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox</title>
+    <style>
+        .item{
+            margin: 5px;
+            padding: 5px;
+            background: #447;
+            text-align: center;
+            font-size: 1em;
+            color:#fff;
+        }
+
+        .container1{
+            max-width: 500px;
+            margin: 0 auto;
+            border: 1px solid #000;
+            /*Por padrão o display é block*/
+        }
+
+        .container2{
+            max-width: 500px;
+            margin: 0 auto;
+            border: 1px solid #000;
+            display: flex; /* Todo display flex tem seus elementos flexitens*/
+        }
+
+        .container3{
+            /*Se não definir altura, fica por padrão ocuapando toda a tela*/
+            margin: 0 auto;
+            border: 1px solid #000;
+            display: flex;
+        }
+
+        .container4{
+            max-width: 500px;
+            margin: 0 auto;
+            border: 1px solid #000;
+            display: flex; /* Todo display flex tem seus elementos flexitens*/
+        }
+
+        .container5{
+            max-width: 500px;
+            height: 500px;
+            margin: 0 auto;
+            border: 1px solid #000;
+            display: flex;
+        }
+
+        .container6{
+            max-width: 500px;
+            margin: 0 auto;
+            border: 1px solid #000;
+            display: flex;
+        }
+
+        p {
+            text-align: center;
+            margin: 25px 0 0 0;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #777;
+        }
+
+        body{
+            font-family: arial;
+            color: #000;
+        }
+
+    </style>
+</head>
+<body>
+    <h1> Aula 01 - CSS FlexBox, propriedade display:flex</h1>
+
+    <h3>Exemplo 1</h3>
+    <div class="container1">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+        <div class="item">G&P Estudos 4</div>
+        <div class="item">G&P Estudos 5</div>
+        <div class="item">G&P Estudos 6</div>
+    </div>
+
+    <h3>Exemplo 2</h3>
+    <div class="container2">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+        <div class="item">G&P Estudos 4</div>
+        <div class="item">G&P Estudos 5</div>
+        <div class="item">G&P Estudos 6</div>
+    </div>
+
+    <h3>Exemplo 3</h3>
+    <div class="container3">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+        <div class="item">G&P Estudos 4</div>
+        <div class="item">G&P Estudos 5</div>
+        <div class="item">G&P Estudos 6</div>
+    </div>
+
+    <h3>Exemplo 3 - Devido o max widht ser definiido, elementos a mais saem do containner</h3>
+    <div class="container4">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+        <div class="item">G&P Estudos 4</div>
+        <div class="item">G&P Estudos 5</div>
+        <div class="item">G&P Estudos 6</div>
+        <div class="item">G&P Estudos 7</div>
+        <div class="item">G&P Estudos 8</div>
+        <div class="item">G&P Estudos 9</div>
+        <div class="item">G&P Estudos 10</div>
+    </div>
+
+    <h3>Exemplo 4</h3>
+    <div class="container5">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+        <div class="item">G&P Estudos 4</div>
+        <div class="item">G&P Estudos 5</div>
+        <div class="item">G&P Estudos 6</div>
+    </div>
+
+    <h3>Exemplo 5</h3>
+    <div class="container6">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+    </div>
+
+
+    
+</body>
+</html>

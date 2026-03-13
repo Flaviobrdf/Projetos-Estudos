@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox</title>
+
+    <style>
+        p {
+           text-align: center;
+           margin: 25px 0 0 0;
+           font-size: 1.5em;
+           font-weight: bold;
+           color: #777;
+       }
+
+       body{
+           font-family: arial;
+           color: #000;
+       }
+
+       .item{
+           margin: 5px;
+           padding: 5px;
+           background: #447;
+           text-align: center;
+           font-size: 1em;
+           color:#fff;
+       }
+
+
+       .flexivel{
+           display: flex;
+       }
+
+       .horizontal {
+           flex-direction: row;
+       }
+
+       .vertical {
+           flex-direction: column;
+       }
+
+       .container1 {
+           max-width: 500px;
+           height: 500px;
+           margin: 0 auto;
+           border: 1px solid #000;
+           /*justify-content:center; /* Não funciona com flex-grow, que é direcionado com o conteudo se 0*/
+           align-content: space-between;
+       }
+
+
+       .quebra {
+           flex-wrap: wrap;
+       }
+
+       .tam0{
+        flex-grow: 0;
+       }
+
+       .tam1{
+        flex-grow: 1;
+       }
+
+
+       .tam2{
+        flex-grow: 2;
+       }
+
+
+       .tam3{
+        flex-grow: 3;
+       }
+
+
+       .fluxo-horizontal-quebra {
+           flex-flow: row wrap;
+       }
+       
+   </style>
+
+
+</head>
+<body>
+    <h1>Aula 08 - flex-grow</h1>
+    <h3>Exemplo 1</h3>
+    <div class="container1 flexivel horizontal quebra">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+    </div>
+
+    <h3>Exemplo 2</h3>
+    <div class="container1 flexivel horizontal quebra">
+        <div class="item tam1">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+    </div>
+
+    <h3>Exemplo 3</h3>
+    <div class="container1 flexivel horizontal quebra">
+        <div class="item tam1">G&P Estudos 1</div>
+        <div class="item tam1">G&P Estudos 2</div>
+        <div class="item tam2">G&P Estudos 3</div>
+    </div>
+    
+</body>
+</html>

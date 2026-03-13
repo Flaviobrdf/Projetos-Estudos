@@ -1,0 +1,247 @@
+* {
+    margin: 0px;
+}
+
+body {
+    background-color: #f5f2ec;
+    font-family: Calibri;
+}
+
+header {
+    height: 170px;
+    display: flex;
+    background-color: #1e1b13;
+}
+
+.titulo {
+    display: flex;
+    margin: 15px;
+    font-size: 25px;
+
+}
+
+.titulo1 {
+    color: #9a9a97;
+}
+
+.titulo2 {
+    color: #8d5402;
+    margin-left: 7px;
+}
+
+.menu {
+    position: absolute;
+    right: 0px;
+    padding-top: 30px;
+    margin-right: 30px;
+}
+
+.menu,
+ul,
+li {
+    display: inline;
+    margin: 5px;
+}
+
+.menu
+ul
+li 
+a:hover {
+    color: white;
+}
+
+.menu
+ul
+li
+a {
+    text-decoration: none;
+    color: #8d5402;
+    letter-spacing: 1px;
+}
+
+.main {
+    display: flex;
+    margin-top: -80px;
+    justify-content: center;
+}
+
+.imgMuseu {
+    height: 400px;
+    margin: 15px;
+}
+
+.imgdepoimento {
+    height: 400px;
+}
+
+.exposicoes {
+    margin-top: -25px;
+}
+
+.exposicoes a {
+    text-decoration: none;
+    color: #8d5402;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.exposicoes li {
+    display: block;
+    list-style-image: url('./img/fundo-rodape.png');
+    
+}
+
+.exposicoes li:hover {
+    color: #1a721f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.secaoMap a {
+    text-decoration: none;
+    color: #8d5402;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.video-map {
+    display: flex;
+}
+
+.video-map h4 {
+    color: #1a721f;
+    margin-bottom: 20px;
+}
+
+iframe {
+    margin-bottom: 20px;
+}
+
+.secaoVideo {
+    margin-left: 30px;
+    flex: 1;
+}
+
+.secaoMap {
+    margin-left: -50px;
+    flex: 1;
+    margin-right: 50px;
+}
+
+.secaoMap p {
+    margin-bottom: 15px;
+}
+
+.secaoMap a {
+    
+    font-weight: bold;
+}
+
+.lateral {
+    background-color: #ece7dd;
+    margin-top: 15px;
+}
+
+.agVisita{
+    background-color: #cfc8b1;
+}
+
+.agVisita h4 {
+    margin-top: 15px;
+    padding: 20px;
+    margin-left: 10px;
+    background-color: #cfc8b1;
+    color: #94551a;
+}
+
+.visita {
+    margin-left: 40px;
+    display: flex;
+    height: 20px;
+}
+
+.visita p {
+    padding-right: 5px;
+}
+
+input {
+    height: 20px;
+}
+
+.agVisita button {
+    background-color: #9e9271;
+    border: none;
+    color: white;
+    width: 300px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.agVisita button:hover {
+    background-color: #9e9271;
+    border: none;
+    color: rgb(0, 0, 0);
+    width: 300px;
+    font-weight: bold;
+}
+
+.dividirGal h4 {
+    padding: 20px;
+    margin-left: 10px;
+    margin-bottom: 25px;
+    color: #94551a;
+    text-align: left;
+}
+
+.galFotos {
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+}
+
+.fundoImg {
+    display: inline;
+    width: 150px;
+    height: 150px;
+    background-repeat: no-repeat;
+    background-image: url("./img/fundo-foto.png");
+    padding-left: 17px;
+    padding-right: 17px;
+    padding-top: 100px;
+    padding-bottom: 15px;
+}
+
+.galeCentral {
+    text-align: center;
+}
+
+footer {
+    height: 150px;
+    text-align: center;
+}
+
+footer img {
+    margin-top: 20px;
+}
+
+footer div {
+    display: block;
+}
+
+footer nav {
+    margin-top: 40px;
+    margin-left: -50px;
+    margin-bottom: 5px;
+    justify-items: center;
+}
+
+
+footer a {
+    text-decoration: none;
+    color: #8d5402;
+    letter-spacing: 1px;
+    font-weight: bold;
+}

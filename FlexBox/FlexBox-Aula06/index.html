@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox</title>
+
+    <style>
+        p {
+           text-align: center;
+           margin: 25px 0 0 0;
+           font-size: 1.5em;
+           font-weight: bold;
+           color: #777;
+       }
+
+       body{
+           font-family: arial;
+           color: #000;
+       }
+
+       .item{
+           margin: 5px;
+           padding: 5px;
+           background: #447;
+           text-align: center;
+           font-size: 1em;
+           color:#fff;
+
+       }
+
+       .item2{
+           margin: 5px;
+           padding: 5px;
+           background: #447;
+           text-align: center;
+           font-size: 1em;
+           color:#fff;
+           height: 30px;
+           width: calc(33.3333% - 20px);
+       }
+
+       .flexivel{
+           display: flex;
+       }
+
+       .horizontal {
+           flex-direction: row;
+       }
+
+       .vertical {
+           flex-direction: column;
+       }
+
+       .container1 {
+           max-width: 500px;
+           height: 500px;
+           margin: 0 auto;
+           border: 1px solid #000;
+           justify-content:space-around; /* controla alinhamento do item padrão*/
+           align-items:flex-start;
+           /*Padrão (sem a quebra) _> flex-wrap: nowrap; não quebra a linha*/
+       }
+
+       .container2 {
+           max-width: 500px;
+           height: 500px;
+           margin: 0 auto;
+           border: 1px solid #000;
+           justify-content:center; /* controla alinhamento do item padrão*/
+           align-items:flex-end;
+           /*Padrão (sem a quebra) _> flex-wrap: nowrap; não quebra a linha*/
+       }
+
+       .container3 {
+           max-width: 500px;
+           height: 500px;
+           margin: 0 auto;
+           border: 1px solid #000;
+           justify-content:space-around; /* controla alinhamento do item padrão*/
+           align-items:center;
+           /*Padrão (sem a quebra) _> flex-wrap: nowrap; não quebra a linha*/
+       }
+
+       .container4 {
+           max-width: 500px;
+           height: 500px;
+           margin: 0 auto;
+           border: 1px solid #000;
+           justify-content:center; /* controla alinhamento do item padrão*/
+           align-items:center;
+           /*Padrão (sem a quebra) _> flex-wrap: nowrap; não quebra a linha*/
+       }
+
+       .quebra {
+           flex-wrap: wrap;
+       }
+
+       .fluxo-horizontal-quebra {
+           flex-flow: row wrap;
+       }
+
+
+       
+   </style>
+
+
+</head>
+<body>
+    <h1>Aula 6 - align-items</h1>
+    
+    <h3>Exemplo 1 - item com propriedade específica</h3>
+    <div class="container1 flexivel horizontal">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+    </div>
+
+    <h3>Exemplo 2 - item com propriedade específica</h3>
+    <div class="container2 flexivel horizontal">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+    </div>
+
+    <h3>Exemplo 3 - item com propriedade centralizada</h3>
+    <div class="container3 flexivel horizontal">
+        <div class="item">G&P Estudos 1</div>
+        <div class="item">G&P Estudos 2</div>
+        <div class="item">G&P Estudos 3</div>
+    </div>
+
+    <h3>Exemplo 4 - Adicionar 3 elementos na tela</h3>
+    <div class="container4 flexivel horizontal quebra">
+        <div class="item2">G&P Estudos 1</div>
+        <div class="item2">G&P Estudos 2</div>
+        <div class="item2">G&P Estudos 3</div>
+        <div class="item2">G&P Estudos 4</div>
+        <div class="item2">G&P Estudos 5</div>
+    </div>
+
+    
+</body>
+</html>

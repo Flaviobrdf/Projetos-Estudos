@@ -1,0 +1,36 @@
+body{
+    background: #95ffba;
+}
+
+h1{
+    text-align: center;
+}
+
+div {
+    text-align: center;
+}
+
+button {
+    margin: 8px;
+    height: 50px;
+    width: 350px;
+    box-shadow: 5px 5px 5px #000;
+    border: solid 1px rgb(86, 107, 121);
+    border-radius: 20px;
+    background-color: #dfdfdf;
+    transition: background-color 0.5s ease, color 0.5s ease, transform 0.5s 
+}
+
+button:hover {
+    background-color: rgb(89, 89, 220);
+    color: white;
+    transform: scale(1.05)
+    
+}
+
+button p {
+    font-weight: bold;
+    font-size: 16px;
+    color: black;
+    cursor:pointer;
+}

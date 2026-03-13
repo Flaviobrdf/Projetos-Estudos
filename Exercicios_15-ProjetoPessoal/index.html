@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Funciona a Impressora 3D</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            padding-top: 56px;
+        }
+        .navbar-nav {
+            margin: 0 auto;
+        }
+        .img-fluid {
+            max-height: 300px;
+            display: block;
+            margin: 0 auto 20px auto;
+            padding: 10px;
+        }
+        .content-section {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+        .content-section img {
+            flex: 0 0 auto;
+        }
+        .content-section div {
+            flex: 1 1 auto;
+            padding-left: 20px;
+        }
+        footer {
+            background-color: #f8f9fa;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Menu Superior Fixo -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <a class="navbar-brand" href="#"><img src="icone.png" alt="Ícone" width="30" height="30"> Impressora 3D</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#como-funciona">Como Funciona</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#filamentos">Filamentos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#aplicacoes">O Que Dá Para Fazer</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Conteúdo da Página -->
+    <div class="container">
+        <section id="como-funciona" class="content-section">
+            <img src="imagem1.jpg" alt="Imagem de Impressora 3D" class="img-fluid">
+            <div>
+                <h2>Como Funciona</h2>
+                <p>A impressora 3D funciona através de um processo chamado manufatura aditiva, onde camadas de material são depositadas uma sobre a outra para criar um objeto tridimensional. Este processo começa com a criação de um modelo digital, que é então dividido em camadas pelo software da impressora. A impressora segue estas camadas para construir o objeto, camada por camada.</p>
+                <p>Existem diferentes tipos de impressoras 3D, como FDM (Fused Deposition Modeling), SLA (Stereolithography) e SLS (Selective Laser Sintering), cada uma utilizando diferentes métodos e materiais para criar objetos.</p>
+            </div>
+        </section>
+
+        <section id="filamentos" class="content-section">
+            <img src="imagem2.jpg" alt="Imagem de Filamentos" class="img-fluid">
+            <div>
+                <h2>Filamentos</h2>
+                <p>Os filamentos são os materiais usados na impressão 3D. Os mais comuns são PLA (ácido polilático), ABS (acrilonitrila butadieno estireno) e PETG (polietileno tereftalato glicol). Cada tipo de filamento tem suas próprias características e aplicações:</p>
+                <ul>
+                    <li><strong>PLA:</strong> Fácil de usar, biodegradável e ideal para protótipos e peças decorativas.</li>
+                    <li><strong>ABS:</strong> Durável, resistente ao calor e adequado para peças funcionais e mecânicas.</li>
+                    <li><strong>PETG:</strong> Combina a facilidade de uso do PLA com a durabilidade do ABS, sendo ótimo para peças que precisam de resistência e flexibilidade.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="aplicacoes" class="content-section">
+            <img src="imagem3.jpg" alt="Imagem de Aplicações" class="img-fluid">
+            <div>
+                <h2>O Que Dá Para Fazer</h2>
+                <p>Com uma impressora 3D, é possível criar uma variedade de objetos, desde protótipos e peças de reposição até brinquedos e itens de decoração. Algumas das aplicações mais comuns incluem:</p>
+                <ul>
+                    <li><strong>Prototipagem Rápida:</strong> Permite a criação rápida de modelos para testes e desenvolvimento de produtos.</li>
+                    <li><strong>Peças de Reposição:</strong> Ideal para fabricar peças sob medida para reparos e manutenção.</li>
+                    <li><strong>Educação:</strong> Ferramenta valiosa para ensinar conceitos de design, engenharia e manufatura.</li>
+                    <li><strong>Arte e Design:</strong> Criação de esculturas, joias e outros itens artísticos personalizados.</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Impressora 3D. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Scripts do Bootstrap -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

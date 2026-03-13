@@ -1,0 +1,168 @@
+@font-face {
+    font-family: 'title';
+    font-weight: normal;
+    font-style: normal;
+    src: url("../src/Informative-Regular.woff");
+}
+
+@font-face {
+    font-family: 'Informative Semibold';
+    font-style: normal;
+    font-weight: normal;
+    src: url("../src/Informative\ SemiBold.woff");
+}
+
+* {
+    margin: 0;
+    font-family: title;
+}
+
+body {
+    background: #e6e6e6;
+}
+
+.superior {
+    background: #ffb300;
+    text-align: center;
+    width: 100%;
+}
+
+.titulo {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.titulo1 {
+    color: black;
+}
+
+.titulo2 {
+    color: white;
+    margin-left: -5px;
+}
+
+.titulo1,
+.titulo2 {
+    display: inline;
+    font-family: 'Informative Semibold';
+}
+
+.titulo1 .titulo2 {
+    display: inline;
+    font-weight: bold;
+}
+
+ul {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+span:hover {
+    background-color: white;
+}
+
+a {
+    text-decoration: none;
+    text-align: center;
+    margin: 11px;
+    font-size: 13px;
+    color: #fff;
+}
+
+a:hover {
+    color: #ffb300;
+}
+
+.postagem {
+    display: flex;
+}
+
+.secaoPost {
+    float: left;
+}
+
+.post {
+    height: auto;
+    background-color: white;
+    margin-left: 80px;
+    margin-bottom: 15px;
+    padding-right: 20px;
+}
+
+.post img {
+    height: 100%;
+    width: 97%;
+    object-fit: cover;
+    margin: 20px;
+    margin-top: 0;
+}
+
+.post p {
+    font-size: 14px;
+    margin-top: -42px;
+    padding: 20px;
+    border-top: 1px #000;
+}
+
+.post a {
+    margin-top: -20px;
+    margin-left: 20px;
+    padding-bottom: 20px;
+    color: #ffb300;
+    text-align: left;
+    display: block;
+}
+
+h3 {
+    padding: 20px;
+    color: #ffb300;
+}
+
+.secaoLateral {
+    float: right;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+h4 {
+    padding: 5px;
+    background-color: #bbb;
+}
+
+.atualizacoes {
+    width: 200px;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #fff;
+}
+
+.atualizacoes p {
+    font-size: 14px;
+    border-top: 1px dotted #ddd;
+}
+
+.atualizacoes a {
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-bottom: 5px;
+    color: #ffb300;
+    text-align: left;
+    display: block;
+}
+
+.atualizacoes ul {
+    margin-left: -20px;
+    margin-top: -15px;
+    margin-bottom: -20px;
+    line-height: 12px;
+}
+
+.footer {
+    margin-bottom: 15px;
+    margin-left: 80px;
+    margin-right: 0px;
+    height: 20px;
+    background-color: #bbb;
+    text-align: center;
+    padding: 10px;
+}

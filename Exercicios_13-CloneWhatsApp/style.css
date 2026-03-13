@@ -1,0 +1,301 @@
+body {
+    margin: 0px;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+}
+
+.notify p {
+    margin: 0px;
+    padding: 0px;
+}
+
+.user {
+    height: 60px;
+    border: 1px solid #cccccc;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #eeeeee;
+}
+
+.user img {
+    height: 40px;
+    margin: 10px;
+    border-radius: 50%;
+    background-color: #cccccc;
+    justify-content: flex-start;
+}
+
+.menuEsquerdo {
+    margin-left: -20px;
+}
+
+.menuEsquerdo img {
+    height: 40px;
+    background-color: #eeeeee;
+}
+
+.menuEsquerdo button {
+    border: none;
+    cursor: pointer;
+    height: 60px;
+    background-color: none;
+    margin: 0px;
+}
+
+.menuEsquerdo button:hover {
+    background-color: #d0d3d3;
+    
+}
+
+.notify {
+    background-color: #81e3ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.notify img {
+    height: 50px;
+    margin: 20px;
+    margin-left: -30px;
+    
+}
+
+.pesquisa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f8f8;
+}
+
+.pesquisa img {
+    height: 40px;
+    position: absolute;
+    left: 20px;
+    /* Ajuste conforme necessário */
+
+}
+
+.pesquisa input {
+    height: 40px;
+    width: 400px;
+    border-radius: 30px;
+    border: 0px solid #fff;
+    margin: 10px;
+    text-align: center; 
+}
+
+.usuario01 {
+    text-align: center;
+    display: flex;
+    height: 80px;
+    /* background-color: #eeeeee; */
+    border-bottom: 1px solid #dcdcdc;
+}
+
+a {
+    text-decoration: none;
+    color: none;
+    color: inherit;
+}
+
+a:hover {
+    background-color: #d0d3d3;
+}
+
+a:active {
+    background-color: red; /* Cor desejada ao clicar */
+}
+
+.avatar img {
+    height: 60px;
+    margin: 10px;
+    border-radius: 50%;
+    background-color: #cccccc;
+}
+
+.avatarMsg h4 {
+    margin: 0px;
+    margin-top: 5px;
+}
+
+.avatarMsg {
+    justify-content: center;
+    align-items: center;
+}
+
+.avatarMsg div {
+    display: flex;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.avatarMsg img {
+    height: 20px;
+}
+
+.avatarMsg p {
+    margin-top: 0px;
+    margin-left: 5px;
+}
+
+.nomeHora {
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nomeHora span {
+    font-size: 13px;
+    color: #80868a;
+}
+
+.textoQtd {
+    display: flex;
+    justify-content: space-between;
+}
+
+.textoQtd div {
+    margin-left: 0px;
+}
+
+.textoQtd span {
+    font-size: 13px;
+    color: #ffffff;
+    background-color: #3cff0c;
+    width: 20px;
+    height: 20px;
+    border-radius: 30px;
+}
+
+.textoQtd span p {
+    padding-top: 3px;
+    padding-right: 5px;
+}
+
+section {
+    width: 100%;
+    height: 81vh;
+}
+
+.conversa {
+    height: 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #eeeeee;
+    border: 1px solid #cccccc;
+}
+
+.conversa img {
+    height: 40px;
+    margin: 10px;
+    border-radius: 50%;
+    background-color: #cccccc;
+}
+
+.menuDireito {
+    margin-left: 280px;
+    width: 250px;
+}
+
+.menuDireito img {
+    background-color: #eeeeee;
+}
+
+.menuDireito button {
+    border: none;
+    cursor: pointer;
+    height: 60px;
+    background-color: none;
+}
+
+.menuDireito button:hover {
+    background-color: #d0d3d3;
+    
+}
+
+.mensagem {
+    height: 100%;
+    background-image: url("./img/background_whats.png") ;
+    background-color: rgba(192, 155, 123, 0.281);
+}
+
+.mensagem img {
+    position: absolute;
+    bottom: 20px;
+    right: 0;
+    margin: 50px;
+    z-index: 2; 
+}
+
+.mensagem p {
+    position: absolute;
+    bottom: 20px;
+    right: 0;
+    margin: 60px;
+    margin-right: 120px;
+    color: #000;
+    font-weight: bold;
+    z-index: 2; 
+}
+
+.mensagemrecebida img {
+    position: absolute;
+    bottom: 50px;
+    left: 500;
+    margin: 50px;
+    z-index: 2; 
+}
+
+.mensagemrecebida p {
+    position: absolute;
+    bottom: 50px;
+    left: 480px;
+    margin: 60px;
+    color: #000;
+    font-weight: bold;
+    z-index: 2; 
+}
+
+.opaca{
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(241, 227, 227, 0.733); 
+    z-index: 1; 
+}
+
+.escrever {
+    height: 60px;
+    background-color: #efefef;
+    display: flex;
+}
+
+.escrever input {
+    height: 40px;
+    width: 100%;
+    border-radius: 30px;
+    border: 0px solid #fff;
+    margin: 10px;
+    text-align: center; 
+}
+
+.escrever img {
+    height: 20px;
+    opacity: 0.7;
+    margin: 15px;
+}
+
+.escrever button {
+    border: none;
+    cursor: pointer;
+}
+
+.escrever button:active {
+    background-color: #d0d3d3;
+}

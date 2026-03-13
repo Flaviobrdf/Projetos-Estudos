@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox</title>
+
+    <style>
+        p {
+           text-align: center;
+           margin: 25px 0 0 0;
+           font-size: 1.5em;
+           font-weight: bold;
+           color: #777;
+       }
+
+       body{
+           font-family: arial;
+           color: #000;
+       }
+
+       .item{
+           margin: 5px;
+           padding: 5px;
+           background: #447;
+           text-align: center;
+           font-size: 1em;
+           color:#fff;
+           width: 150px;
+       }
+
+
+       .flexivel{
+           display: flex;
+       }
+
+       .horizontal {
+           flex-direction: row;
+       }
+
+       .vertical {
+           flex-direction: column;
+       }
+
+       .container1 {
+           max-width: 500px;
+           height: 500px;
+           margin: 0 auto;
+           border: 1px solid #000;
+           justify-content:center; /* Não funciona com flex-grow, que é direcionado com o conteudo se 0*/
+           align-items: center;
+       }
+
+
+       .quebra {
+           flex-wrap: wrap;
+       }
+
+       .tam1{
+        flex-grow: 1;
+       }
+
+       .basea{
+        flex-basis: auto;
+       }
+
+       .base0{
+        flex-basis: 0;
+       }
+
+       .base1{
+        flex-basis: 1;
+       }
+
+       .base2{
+        flex-basis: 2;
+       }
+
+       .base3{
+        flex-basis: 3;
+       }
+
+       .ordem0 {
+        order: 0;
+       }
+
+       .ordem1 {
+        order: 1;
+       }
+
+
+       .ordem2 {
+        order: 2;
+       }
+
+
+       .ordem3 {
+        order: 3;
+       }
+
+
+       .fluxo-horizontal-quebra {
+           flex-flow: row wrap;
+       }
+
+       .reduzir0{
+        flex-shrink: 0;
+       }
+
+
+       .reduzir1{
+        flex-shrink: 1;
+       }
+
+       .reduzir2{
+        flex-shrink: 2;
+       }
+       
+   </style>
+
+</head>
+<body>
+    <h1>Aula 11 - flex-srink - Capacidade que o elemento tem de reduzir no container</h1>
+    <h3>Exemplo 1</h3>
+    <div class="container1 flexivel horizontal">
+        <div class="item tam1 reduzir1">G&P Estudos 1</div>
+        <div class="item tam1 reduzir0">G&P Estudos 2</div>
+        <div class="item tam1 reduzir0">G&P Estudos 3</div>
+        <div class="item tam1 reduzir1">G&P Estudos 4</div>
+    </div>
+
+    <h3>Exemplo 2</h3>
+    <div class="container1 flexivel horizontal">
+        <div class="item tam1 reduzir2">G&P Estudos 1</div>
+        <div class="item tam1 reduzir2">G&P Estudos 2</div>
+        <div class="item tam1 reduzir2">G&P Estudos 3</div>
+        <div class="item tam1 reduzir2">G&P Estudos 4</div>
+    </div>
+
+    
+</body>
+</html>

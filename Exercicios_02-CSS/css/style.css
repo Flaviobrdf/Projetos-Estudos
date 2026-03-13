@@ -1,0 +1,79 @@
+body {
+    background: #000;
+    margin: 0;
+}
+
+.central {
+    text-align: center;
+    margin: 40px;
+}
+
+h1,
+h2 {
+    color: #fff;
+}
+
+h3,
+h4 {
+    color: #ff0;
+}
+
+h5,
+h6 {
+    color: #f00;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-align: left;
+}
+
+.textInicial {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+#texto01 {
+    margin: 20px;
+    padding: 10px;
+    border: #d7f1f3 2px solid;
+    color: #0f0;
+    font-size: 20px;
+}
+
+#figuraHomem {
+    border: 1px 15px;
+    width: 300px;
+    border-radius: 100%;
+}
+
+#club {
+    width: 300px;
+    border-radius: 35px;
+}
+
+#cliqueAqui {
+    margin: 8px;
+    width: 150px;
+    box-shadow: 5px 5px 5px #000;
+    border: solid 1px rgb(151, 151, 245);
+    border-radius: 70px;
+    background-color: #1bf0ff;
+    transition: background-color 0.5s ease, color 0.5s ease, transform 0.5s
+}
+
+#cliqueAqui:hover {
+    background-color: rgb(151, 151, 218);
+    color: rgb(75, 169, 192);
+    transform: scale(1.2);
+}
+
+#cliqueAqui p {
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+    cursor: pointer;
+}

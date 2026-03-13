@@ -1,0 +1,146 @@
+body {
+    background: url(./img/capa\ 1.png), url(./img/ruido\ 1.png), linear-gradient(50deg, #ff4169, #7c26f8);
+    background-size: cover;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+header {
+
+    /* background-color: linear-gradient (#d42279, #bc23a4, #b631ba);  */
+    height: 480px;
+    text-align: center;
+    background-image: url('./img/ruido\ 1.png');
+    margin: 0px;
+
+}
+
+
+.menu {
+    background-color: rgba(70, 10, 60, 0.7);
+    height: 50px;
+}
+
+.botoesHome {
+    margin-bottom: 15px;
+}
+
+.botoesHome button:hover {
+    color: black;
+    font-weight: bold;
+}
+
+.imgCentral {
+    height: 400px;
+
+}
+
+.imgCentral p {
+    font-size: 75px;
+    font-weight: bold;
+    color: white;
+}
+
+.imgCentral button {
+    border: solid 2px white;
+    border-radius: 30px;
+}
+
+.imgCentral button:hover {
+    background-color: #851ef6;
+    border: solid 2px #851ef6;
+    color: white;
+    font-weight: bold;
+}
+
+header .menu .row .col img {
+    height: 30px;
+    margin: 10px;
+}
+
+header .menu .row .col button {
+    font-size: 12px;
+}
+
+.corTitulo {
+    color: #851ef6;
+    font-weight: bolder;
+}
+
+.bg-white {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.recursosSpotify {
+    height: 600px;
+    margin-top: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    color: white;
+    font-weight: bold;
+}
+
+.tamTexto {
+    font-size: 11px;
+}
+
+.facilTitulo {
+    color: #76f2e4;
+    font-weight: bold;
+    stroke: white;
+    stroke-width: 20px;
+}
+
+.blocoEsquerdo {
+    margin-left: 80px;
+}
+
+.facilTexto {
+    color: white;
+    font-size: 11px;
+}
+
+.facilIphones {
+    transform: rotate(30deg);
+    padding-bottom: 50px;
+}
+
+.facilIphones1 {
+    margin-left: 100px;
+    margin-top: 50px;
+
+}
+
+.facilIphones img {
+    max-height: 500px;
+
+}
+
+.footer {
+    background-color: black;
+    height: 100%;
+    padding-top: 10px;
+    padding-bottom: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.footer .col p {
+    margin-top: 35px;
+    margin-bottom: 5px;
+    color: #90946f;
+    font-size: 11px;
+}
+
+.footer .col a {
+    padding-top: 5px;
+    color: white;
+    font-size: 10px;
+    text-decoration: none;
+    margin: 0px;
+    display: block;
+}

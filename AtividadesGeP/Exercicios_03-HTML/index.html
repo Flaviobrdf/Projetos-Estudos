@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eu amo JS</title>
+    <link rel="stylesheet" href="./css/estilo.css">
+</head>
+
+<body>
+    <h1>Bichinhos de Estimação</h1>
+
+    <figure>
+    <section>
+        <button onclick="qualBichinho(`cachorro`)">
+            <img src="./img/cachorro.avif" alt="Cachoro">
+            <p>Cachorro</p>
+        </button>
+        <button onclick="qualBichinho(`gato`)">
+            <img src="./img/gato.avif" alt="Gato">
+            <p>Gato</p>
+        </button>
+        <button onclick="qualBichinho(`calopsita`)">
+            <img src="./img/calopsita.png" alt="Calopsita">
+            <p>Calopsita</p>
+        </button>
+    </section>
+
+    <section>
+        <button onclick="qualBichinho(`peixe`)">
+            <img src="./img/peixe.png" alt="Peixe">
+        <p>Peixe</p>
+        </button>
+        <button onclick="qualBichinho(`tartaruga`)">
+            <img src="./img/tartaruga.jpg" alt="tartaruga">
+            <p>Tartaruga</p>
+        </button>
+        <button onclick="qualBichinho(`Porquinho Da India`)">
+            <img src="./img/porquinho da india.jpg" alt="Porquinho-da-ìndia">
+            <p>Porquinho Da India</p>
+        </button>
+    </section>
+
+    <section>
+        <button onclick="qualBichinho(`coelho`)">
+            <img src="./img/coelho.png" alt="Coelho">
+        <p>Coelho</p>
+    </button>
+        <button onclick="qualBichinho(`furão`)">
+            <img src="./img/furao.jpg" alt="Furão">
+        <p>Furão</p>
+    </button>
+        <button onclick="qualBichinho(`iguana`)">
+            <img src="./img/iguana.jpg" alt="Iguana">
+        <p>Iguana</p>
+    </button>
+    </section>
+
+        <figcaption> Clique na imagem de um bichinho que tem ou já teve.</figcaption>
+    </figure>
+
+    <h4 id="bichinho"></h4>
+
+    <h2>Qual o nome do seu bichinho de estimação?</h2>
+
+    <button onclick="nomeBichinho()">Clique aqui e responda</button>
+
+    <p id="resposta"></p>
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>

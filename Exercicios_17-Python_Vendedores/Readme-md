@@ -1,0 +1,19 @@
+O projeto é um simples sistema de cadastro. O código implementa um sistema de menu que permite ao usuário interagir com as classes Vendedores, Produtos e MaiorVenda. As classes são instanciadas e seus métodos são chamados com base na opção escolhida pelo usuário.
+
+•	Adicionar vendedor
+•	Adicionar produtos
+•	Mostrar produtos
+•	Mostrar vendedores
+•	Mostrar maior venda
+
+O projeto foi desenvolvido em Python e utiliza os conceitos fundamentais da Programação Orientada a Objetos (POO) para gerenciar vendedores, produtos e registrar a maior venda.
+
+A estrutura das classes Vendedores, Produtos e MaiorVenda mostra  que elas podem ser projetadas para herdar comportamentos ou atributos de outras classes. 
+
+Os métodos como adicionar_vendedor(), adicionar_produto(), mostrar_produtos() e mostrar_vendedores() tem  polimorfismos, pois são sobrescritos em subclasses.
+
+O encapsulamento é utilizado nas classes Vendedores, Produtos e MaiorVenda, onde atributos e métodos são definidos para gerenciar o estado e comportamento de cada objeto. Por exemplo, a classe Vendedores encapsula a lógica para adicionar e mostrar vendedores.
+
+A abstração é aplicada ao criar classes que representam entidades do mundo real, como Vendedores e Produtos. Cada classe abstrai a complexidade da entidade que representa, fornecendo métodos simples para interagir com ela. Por exemplo, a classe Produtos abstrai a lógica para gerenciar produtos, permitindo que o usuário adicione e mostre produtos sem precisar saber como isso é implementado.
+
+

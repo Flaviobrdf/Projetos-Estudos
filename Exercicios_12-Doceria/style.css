@@ -1,0 +1,202 @@
+body {
+    margin: 0px;
+    font-family: Arial, sans-serif;
+    font-weight: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    display: flex;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #006599;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+header img {
+    width: 60px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+header h1 {
+    text-align: center;
+    margin-top: 100px;
+}
+
+header ul {
+    list-style-type: none;
+
+}
+
+header li {
+    margin-top: 30px;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+}
+
+.banner {
+    width: 100%;
+    margin-top: -250px;
+
+}
+
+.right-section {
+    margin-left: 250px;
+}
+
+.conteudo {
+    background-color: white;
+}
+
+.conteudo h2 {
+    color: #006599;
+    font-size: 40px;
+    margin: 30px;
+    margin-top: 50px;
+}
+
+
+.secao01 {
+    display: flex;
+}
+
+.secao01 div {
+    margin-left: 30px;
+    margin-top: -15px;
+}
+
+.secao01 p {
+    font-size: 15px;
+    margin-bottom: 20px;
+    line-height: 2;
+
+}
+
+.secao01 button {
+    background-color: #006599;
+    height: 50px;
+    width: 120px;
+    border: none;
+    border-radius: 2px;
+    color: white;
+    cursor: pointer;
+}
+
+.imgconteudo {
+    width: 400px;
+    height: 350px;
+    overflow: hidden;
+    position: relative;
+}
+
+.imgconteudo img {
+    position: absolute;
+    left: -90px;
+    width: auto;
+    height: 300px;
+    max-width: none;
+    max-height: none;
+}
+
+.doces1 {
+    margin: 30px;
+}
+
+.doces1 img {
+    height: 150px;
+    margin: 5px;
+}
+
+.doces2 {
+    margin: 15px;
+    display: flex;
+}
+
+.doces2 div {
+    width: 400px;
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+    margin-left: 15px;
+}
+
+.doces2 img {
+    position: absolute;
+    top: -50px;
+    width: auto;
+    height: 300px;
+    max-width: none;
+    max-height: none;
+}
+
+.doces3 {
+    display: flex;
+}
+
+
+.doces3 div {
+    width: 400px;
+    height: 150px;
+    overflow: hidden;
+    position: relative;
+}
+
+.doces3 img {
+    position: absolute;
+    top: -30px;
+    width: auto;
+    height: 200px;
+    max-width: none;
+    max-height: none;
+    margin: 30px;
+}
+
+form {
+    margin: 30px;
+    color: #006599;
+}
+form input, textarea {
+    border: 1px solid #006599;
+    color: #006599;
+    width: 400px;
+}
+
+form ::placeholder {
+    color: #006599;
+}
+
+
+form .button {
+    background-color: #006599;
+    height: 50px;
+    width: 120px;
+    border: none;
+    border-radius: 2px;
+    color: white;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    margin: 100px;
+    color: #006599;
+    font-weight: bold;
+    font-size: 20px;
+}

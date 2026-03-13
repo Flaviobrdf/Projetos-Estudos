@@ -1,0 +1,244 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #22292c;
+    color: white;
+}
+
+header span {
+    font-size: 20px;
+    margin: 8PX;
+    font-weight: bold;
+}
+
+header nav {
+    margin-left: auto;
+}
+
+.carousel {
+    position: relative;
+    max-height: 100vh;
+    overflow: hidden;
+}
+
+.carousel-inner {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.carousel-inner .item img {
+    width: 100%;
+    height: auto;
+}
+
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 100%;
+}
+
+.menu li {
+    height: 30px;
+    width: 30px;
+    margin-right: 10px;
+    margin-top: 5px;
+    background-color: aqua;
+    display: inline-block;
+}
+
+h1 {
+    width: 50%;
+}
+
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px;
+    padding: 10px;
+    margin: 20px;
+}
+
+.produtos div {
+    background-color: #efeeec;
+    border: 1px solid #ddd;
+    padding: 10px;
+    width: 240px;
+    height: 460px;
+    overflow: hidden;
+    position: relative;
+}
+
+.produtos img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.iconlike {
+    width: 25px;
+    height: 25px;
+    background-image: url('./icon/like.png');
+    background-size: cover;
+    float: right;
+    cursor: pointer;
+}
+
+
+.iconliked {
+    background-image: url('./icon/liked.png');
+}
+
+.produtos p {
+    font-size: 13px;
+    font-weight: bold;
+    font-weight: 5px;
+    margin: 5px 0px 0px 0px;
+}
+
+.produtos span {
+    margin-top: 20px;
+    font-size: 10px;
+}
+
+button {
+    background-color: #000;
+    color: #fff;
+    border-radius: 5px;
+    width: 100%;
+    height: 30px;
+    margin-top: 10px;
+}
+
+.carrinho {
+    display: block;
+    white-space: nowrap;
+    overflow-x: auto;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 550px;
+}
+
+.itens {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.itens img {
+    height: 80px;
+    object-fit: cover;
+    display: inline-block;
+    border-radius: 5px;
+
+}
+
+.itens p {
+    display: inline;
+    padding: 50px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.itens div {
+    display: inline-block;
+    margin: 20px;
+    width: 150px;
+}
+
+.container h1 {
+    margin-top: 50px;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 20%;
+}
+
+.form-group.wide {
+    flex: 2 1 50%;
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-group,
+    .form-group.wide {
+        flex: 1 1 100%;
+    }
+}
+
+select {
+    padding: 3px;
+}
+
+.confirmar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-items: center;
+}
+
+.confirmar input {
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #22292c;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+footer a {
+    display: block;
+    text-decoration: none;
+    color: #fff;
+}
+
+footer p {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+}
+
+.footer-column {
+    flex: 1;
+    text-align: center;
+}
+
+
+.user-menu {
+    position: relative;
+}
