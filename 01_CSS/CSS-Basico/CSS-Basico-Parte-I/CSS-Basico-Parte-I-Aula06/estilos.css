@@ -1,0 +1,15 @@
+p{
+    font-size: 30px;
+    text-align: justify;
+    margin: 20px;
+}
+
+body {
+
+    padding: 20px;
+    background-image: url(../src/css-logo.png), url(../src/css-logo.png);
+    background-repeat: repeat-x, no-repeat;
+    background-size: 20px, 150px;
+    background-attachment: fixed, scroll;
+    background-position: 0px 0px, right 40px;
+}

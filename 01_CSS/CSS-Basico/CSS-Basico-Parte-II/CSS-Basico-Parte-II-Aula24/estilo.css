@@ -1,0 +1,32 @@
+table, td, th {
+    border: 1px solid #000;
+
+}
+
+table {
+    width: 500px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    empty-cells: hide; /*esconder células vazias*/
+    /*border-collapse: separate;
+    border-spacing: 5px 5px;*/
+}
+
+.zebra tr:nth-child(even){
+ background: #ddd;
+}
+
+.zebra tr:nth-child(odd){
+    background: #fe1;
+   }
+
+td, th {
+    height: 50px;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #8a8;
+    color: #fff;
+    font-size: 25px;
+}

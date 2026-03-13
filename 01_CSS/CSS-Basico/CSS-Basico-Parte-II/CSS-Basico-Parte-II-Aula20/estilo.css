@@ -1,0 +1,23 @@
+#object-menu {
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+}
+
+a{
+    text-decoration: none;
+    background-color: #004;
+    color: #fff;
+    padding: 0px;
+    margin: 0px;
+    display: table-cell;
+    text-align: center;
+    vertical-align: middle;
+    width: 200px;
+    height: 40px;
+    font-size: 18px;
+}
+
+a:hover{
+    background-color: #44d;
+}

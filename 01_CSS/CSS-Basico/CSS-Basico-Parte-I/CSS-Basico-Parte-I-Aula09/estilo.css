@@ -1,0 +1,29 @@
+p {
+    margin-top: 50px;
+    width: 500px;
+    padding: 10px;
+} 
+
+.configGeral {
+    border-top: #000 solid 15px;
+    border-right: #00f double 15px;
+    border-bottom: #f00 dotted 15px;
+    border-left: #0f0 groove 15px;
+}
+
+.configIndividual {
+    border-top-width: 10px;
+    border-right-width: 10px;
+    border-bottom-width: 10px;
+    border-left-width: 10px;
+
+    border-top-style: double;
+    border-right-style: solid;
+    border-bottom-style: groove;
+    border-left-style: dotted;
+
+    border-top-color: #00f;
+    border-right-color: #f00;
+    border-bottom-color: #000;
+    border-left-color: #0f0;
+}

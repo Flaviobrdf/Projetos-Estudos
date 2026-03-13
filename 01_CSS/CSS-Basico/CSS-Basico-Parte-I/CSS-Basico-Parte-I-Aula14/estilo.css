@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+}
+
+#div1 {
+    border: 1px solid #000;
+}
+
+#div2 {
+    border: 2px solid #f00;
+    margin: 50px;
+}
+
+#div3 {
+    border: 2px solid #090;
+    margin: 60px;
+    padding: 50px;
+}
+
+#div4 {
+    border: 2px solid #00f;
+    margin: 60px;
+    padding-top: 0px;
+    padding-right: 20px;
+    padding-bottom: 40px;
+    padding-left: 60px;
+}

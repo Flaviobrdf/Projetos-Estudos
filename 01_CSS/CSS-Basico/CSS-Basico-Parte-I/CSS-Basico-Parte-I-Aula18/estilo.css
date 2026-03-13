@@ -1,0 +1,56 @@
+@font-face {
+    font-family: fontTECh;
+    src:url(../src/ft/ethnocentric.otf);
+}
+
+p {
+    font-size: 20px;
+    margin: 20px;
+    
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    border: 1px solid #555;
+}
+
+h3 {
+    margin-top: 60px;
+    margin-left: 20px;
+    margin-bottom: -10px;
+    font-weight: lighter;
+}
+
+#p1 {
+    font-style: italic;
+}
+
+#p2 {
+    font-style: oblique;
+}
+
+#p3 {
+    font-size: 30px;
+}
+
+#p4 {
+    font-weight: bold;
+}
+
+#p5 {
+    font-weight:lighter;
+}
+
+#p6 {
+    font-variant: small-caps;
+}
+
+#p7 {
+    font-family: fontTECh;
+}
+
+.dancing-script-letras {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight:bold;
+    font-style: normal;
+    font-size: 30px;
+  }

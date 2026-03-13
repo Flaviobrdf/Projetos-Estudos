@@ -1,0 +1,68 @@
+#s1 {
+    background-color: #f00;
+    height: 30px;
+    
+    display: flex;
+    display: -webkit-flex;
+    display: -moz-flez;
+
+    /*Quebra de linha*/
+    -webkit-flex-wrap: wrap;
+    -moz-flex-wrap: wrap;
+    flex-wrap: wrap;
+
+    justify-content: flex-end; /*Alinhamento horizontal*/
+    
+    /* Alinhament vertical*/
+    align-items: center;
+    
+}
+
+div {
+    width: 120px;
+}
+
+#s2, #s3, #s4{
+    display: flex;
+    display: -webkit-flex;
+    display: -moz-flez;
+
+    /*Quebra de linha*/
+    -webkit-flex-wrap: wrap;
+    -moz-flex-wrap: wrap;
+    flex-wrap: wrap;
+
+    justify-content: center; /*Alinhamento horizontal*/
+    
+    /* Alinhament vertical*/
+    align-items: center;
+    
+}
+
+#d7, #d8, #d9, #d10, #d11, #d12, #d13  {
+    height: 100px;
+    width: 150px;
+    border:1px solid #f00;
+    margin: 5px;
+    
+}
+
+#d14, #d15, #d16  {
+        /*Quebra de linha*/
+        -webkit-flex-wrap: wrap;
+        -moz-flex-wrap: wrap;
+        flex-wrap: wrap;
+    height: 100px;
+    width: 150px;
+    border:1px solid #f00;
+    margin: 5px;
+}
+
+#s4 {
+    background-color: #888;
+    height: 30px;
+    color: #fff;
+}
+
+
+

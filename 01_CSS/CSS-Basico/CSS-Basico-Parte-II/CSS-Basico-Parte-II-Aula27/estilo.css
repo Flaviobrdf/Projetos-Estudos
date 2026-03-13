@@ -1,0 +1,44 @@
+div {
+    margin: 5px;
+}
+
+.div1 {
+    border: 1px solid #000;
+    background-color: tomato;
+    width: 200px;
+    height: 200px;
+    display: table-cell;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.div2 {
+    border: 1px solid #000;
+    background-color: tomato;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    line-height: 200px;
+}
+
+ol,ul,li {
+    border: 1px solid #000;
+    margin: 0px;
+    padding: 0px;
+}
+
+ol {
+    display: table;
+}
+ul {
+    display: table-row;
+}
+
+li {
+    display: table-cell;
+    text-align: center;
+}
+
+.titulo {
+    background-color: turquoise;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Básico Parte II</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script>
+        var y,n=0,ny=0, rotYINT;
+
+        function rotateYDIV () {
+            y=document.getElementById("dv1");
+            clearInterval(rotYINT);
+            rotYINT=setInterval("startYRotate()",10);
+        }
+
+        function startYRotate(){
+            ny=ny+1;
+            y.style.transform="rotateY(" + ny + "deg) translate(200px,200px)";
+            if(ny==180 || ny >=360){
+                clearInterval(rotYINT);
+                if(ny>=360) (ny=0)
+            }
+        }
+
+    </script>
+</head>
+<body>
+    <h1>Aula 22 - Transformações 3D</h1>
+    <h3> transform: </h3>
+    
+    <div id="dv1" onclick="rotateYDIV()">
+        <p>transform: rotateY(45deg);</p>
+    </div>
+
+
+</body>
+</html>

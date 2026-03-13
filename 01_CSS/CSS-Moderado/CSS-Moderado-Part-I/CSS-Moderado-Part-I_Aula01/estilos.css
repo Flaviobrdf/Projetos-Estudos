@@ -1,0 +1,13 @@
+/* p.gp::before{ */
+.gp::before{ 
+    content: url(logo.png);
+    color: #f00;
+}
+
+p::after {
+    content: " - Estudando";
+}
+
+p{
+    font-size: 40px;
+}

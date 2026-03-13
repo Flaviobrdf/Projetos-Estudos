@@ -1,0 +1,48 @@
+body{
+    margin: 0px;
+}
+
+p {
+    margin: 10px;
+}
+
+div {
+    border: 1px solid #000;
+}
+
+#dv1 {
+    margin-top: 5px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 5px;
+}
+
+#dv2 {
+    margin: 5px 20px 30px 5px;
+}
+
+#dv3 {
+    width: 300px;
+    height: 300px;
+    margin: auto;
+}
+
+#dv4 {
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+#dv5{
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+#dv5 p{
+    border: 1px solid #f00;
+    margin: 0px;
+    text-align: center;
+}

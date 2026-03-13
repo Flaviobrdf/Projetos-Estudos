@@ -1,0 +1,28 @@
+p {
+    margin-top: 70px;
+    padding: 1%;
+}
+#repetir {
+    border: 30px solid;
+    border-image: url(../src/bol.png) 30 round;
+}
+
+#esticar {
+    border: 30px solid;
+    border-image: url(../src/bol.png) 30 stretch;
+}
+
+#fatiar60 {
+    border: 30px solid;
+    border-image: url(../src/bol.png) 60 round;
+}
+
+#fatiar20 {
+    border: 30px solid;
+    border-image: url(../src/bordastri.png) 20 round;
+}
+
+#esticar20 {
+    border: 30px solid;
+    border-image: url(../src/bordastri.png) 20 stretch;
+}

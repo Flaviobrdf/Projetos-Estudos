@@ -1,0 +1,88 @@
+p {
+    
+    margin: 10px;
+    margin-top: 40px;
+    color: #000;
+}
+
+div {
+    margin: 10px;
+}
+
+#dv1 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: linear-gradient(to right, #f00,#ff0);
+}
+
+#dv2 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: linear-gradient(to bottom, #f00,#ff0);
+}
+
+#dv3 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: linear-gradient(to left, #f00,#ff0);
+}
+
+#dv4 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: linear-gradient(to top, #f00,#ff0);
+}
+
+#dv5 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: linear-gradient(45deg, #f00,#f0f,#00f,#ff0);
+}
+
+#dv6 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: linear-gradient(180deg, #f00,#f0f,#00f,#ff0);
+}
+
+#dv7 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: linear-gradient(90deg, #f00 0%,#f0f 10%,#00f 30%,#ff0 60%);
+}
+
+#dv8 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: radial-gradient(#ff0 50%, #f00 60%);
+}
+
+#dv9 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: repeating-linear-gradient(90deg,#f00 0%,#ff0 20%);
+}
+
+#dv10 {
+    width: 500px;
+    height: 100px;
+    border: 1px solid #000;
+    background: repeating-radial-gradient(circle,#f00 0%,#ff0 20%);
+}
+
+#dv11{
+    font-size: 70pt;
+    background: linear-gradient(90deg, #f00 0%, #ff0 60%);
+    color: transparent;
+    background-clip: text;
+    margin: -10px;
+}

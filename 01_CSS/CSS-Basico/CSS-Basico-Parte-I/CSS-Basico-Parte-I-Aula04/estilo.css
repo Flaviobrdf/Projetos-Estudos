@@ -1,0 +1,17 @@
+body{
+    background-color: #888;
+    background-image: url(gp.jpg), url(gep.jpg);
+    background-size: 200px, 100px;
+    background-repeat: no-repeat, repeat;
+    background-position: 200px 200px, 0px 0px;
+
+}
+
+p {
+    font-size: 30pt;
+    color: #fff;
+    background-color: #0f0;
+    background-image: url(link.png);
+    background-repeat:  repeat-x;
+    background-position: 0px 8px;
+}

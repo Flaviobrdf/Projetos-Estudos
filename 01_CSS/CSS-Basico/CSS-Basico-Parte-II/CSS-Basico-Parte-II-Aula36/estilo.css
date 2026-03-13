@@ -1,0 +1,14 @@
+p::before {
+    content: url(./img/logo.jpg);
+    color: #f00;
+    height: 100px;
+    border: 1px solid #000;
+}
+
+p::after {
+    content: " - After";
+}
+
+p {
+    font-size: 30px;
+}

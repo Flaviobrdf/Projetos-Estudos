@@ -1,0 +1,48 @@
+div {
+    border: 1px solid #000;
+    margin-top: 25px;
+}
+
+h3 {
+    margin-top: -5px;
+    font-size: 30pt;
+    color: #f00;
+}
+
+p {
+    margin-top: -20px;
+    margin-left: 20px;
+}
+
+#div1 {
+    text-shadow: 10px 10px 0 #000;
+}
+
+#div2 {
+    text-shadow: 10px 10px 10px #000;
+}
+
+#div3 {
+    text-shadow: 5px 5px 10px #000;
+}
+
+#div4 {
+    text-shadow: 5px 5px 10px #888;
+}
+
+#div5 {
+    text-shadow: 5px 5px 10px #888;
+    -webkit-text-fill-color: transparent;
+}
+
+#div6 {
+    text-shadow: 5px 5px 5px #888, -5px -5px 5px #00f,-5px 5px 5px #0f0;
+}
+
+#div7 {
+    width: 500px;
+    height: 200px;
+    border: 1px solid #000;
+    box-shadow: 10px 10px 15px #000;
+    margin: 30px;
+}

@@ -1,0 +1,30 @@
+section {
+    border: 3px solid #f00;
+    height: 200px;
+    
+    display: flex;
+    display: -webkit-flex;
+    display: -moz-flez;
+
+    /*Quebra de linha*/
+    -webkit-flex-wrap: wrap;
+    -moz-flex-wrap: wrap;
+    flex-wrap: wrap;
+
+    justify-content: flex-start; /*Alinhamento horizontal*/
+    -webkit-jusify-content: flex-start;
+    -moz-jusify-content: flex-start;
+
+    /* Alinhament vertical*/
+    align-items: center;
+    flex-direction: row-reverse;
+    
+    
+
+}
+
+div {
+    border: 1px solid #000;
+    width: 100px;
+    
+}

@@ -1,0 +1,62 @@
+section {
+    border: 3px solid #f00;
+    
+    display: flex;
+    display: -webkit-flex;
+    display: -moz-flez;
+
+    /*Quebra de linha*/
+    -webkit-flex-wrap: wrap;
+    -moz-flex-wrap: wrap;
+    flex-wrap: wrap;
+
+    justify-content: flex-start; /*Alinhamento horizontal*/
+    align-items: flex-start;
+
+    /* Alinhament vertical*/
+    flex-direction: row;
+    
+
+}
+
+div {
+    border: 1px solid #000;
+    height: 50px;
+    flex-grow: 1; /* Capacidade de esticar */
+    flex-shrink: 1; /* Capacidade de contrair */
+    /*flex-basis: 50% ;  Espaço ocupado */
+    /*flex:0 1 auto;  grow shrink basis */
+}
+
+#d1 {
+    order: 6;
+    width: 100px;
+    flex-basis: 100%;
+}
+
+#d2 {
+    order: 2;
+    width: 100px;
+    flex-grow: 1;
+}
+
+#d3 {
+    order: 3;
+    width: 100px;
+}
+
+#d4 {
+    order: 4;
+    width: 100px;
+}
+
+#d5 {
+    order: 5;
+    width: 100px;
+}
+
+#d6 {
+    order: 1;
+    width: 100px;
+    flex-grow: 1;
+}
