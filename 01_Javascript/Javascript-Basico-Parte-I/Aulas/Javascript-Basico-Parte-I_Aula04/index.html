@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/estilo.css">
+    <title>Javascript Basico Parte I</title>
+</head>
+<body>
+    <h1>Aula 04 - Diferença entre variáveis LET, VAR e CONST</h1>
+    <p>Variável é uma posição dentro da memória Ram</p>
+
+    <p>Quando se delara uma variável, e interssante que ela esteja acessível apenas no bloco declarado.</p>
+
+    <p>Var: utilizando a variável var, é possível acessar fora do escopo. No exemplo abaixo é possível ver a variável var declarada dentro do escopo (dentro do if) e fora do escopo (fora do if):</p>
+   
+    <img src="./img/vardeclare.JPG" alt="Código javascript var">
+
+    <p>Resultado:</p>
+
+    <img src="./img/varesult.JPG" alt="Resultado do código var">
+
+    <br><br><br>
+
+    <p>Essa abordagem do var, pode provocar um descontrole no código, mas que pode ser resolvido com a utilização da declaração let:</p>
+
+    <img src="./img/letDeclare.JPG" alt="Código javascript let">
+
+    <p>O código acima mostra um exemplo do resultado da variável letdentro e fora do escopo. E abaixo é mostrado o código com erro quando a variável é chamada. Quando dentro do escopo, funciona normal, se fora do escopo, a mesam apresenta um erro:</p>
+
+    <img src="./img/letresult.png" alt="Resultado do código let">
+
+    <br><br><br>
+
+    <p>Existe também a variável const, que é executada dentro do escopo e não pode ser alterada. Abaixo segue um exemplo da chamada de uma variável const e de uma tentativa de alteração do seu valor:</p>
+
+    <img src="./img/constdeclare.JPG" alt="Declaração Const">
+
+    <p>O código const executará a mensagem quando for chamada, mas apresentará erro na tentativa de alterar seu valor, conforme resultado abaixo:</p>
+
+    <img src="./img/constresult.png" alt="Resultado da const">
+
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
